@@ -218,5 +218,16 @@
       "value": 176
     },
     "featured_at": "2026-11-16T23:25:07.111Z"
+  },
+  {
+    "username": "yourknightmare2night",
+    "title": null,
+    "avatar": "https://images.chesscomfiles.com/uploads/v1/user/230197333.6333f9a9.200x200o.541ec99e2ceb.jpg",
+    "profile_url": "https://www.chess.com/member/YourKnightMare2night",
+    "highest_rating": {
+      "label": "Rapid",
+      "value": 1154
+    },
+    "featured_at": "2026-11-24T01:42:54.772Z"
   }
 ]
