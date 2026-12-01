@@ -229,5 +229,16 @@
       "value": 1154
     },
     "featured_at": "2026-11-24T01:42:54.772Z"
+  },
+  {
+    "username": "smj150819",
+    "title": null,
+    "avatar": "https://images.chesscomfiles.com/uploads/v1/user/540985409.15ef69b1.200x200o.bf97fbe8dcdc.jpg",
+    "profile_url": "https://www.chess.com/member/smj150819",
+    "highest_rating": {
+      "label": "Rapid",
+      "value": 899
+    },
+    "featured_at": "2026-12-01T04:45:27.645Z"
   }
 ]

@@ -1,19 +1,19 @@
 {
-  "username": "yourknightmare2night",
+  "username": "smj150819",
   "title": null,
-  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/230197333.6333f9a9.200x200o.541ec99e2ceb.jpg",
-  "profile_url": "https://www.chess.com/member/YourKnightMare2night",
-  "country_url": "https://api.chess.com/pub/country/US",
-  "status": "premium",
-  "joined_chess_com": "2023-01-22T18:04:05.000Z",
-  "joined_acfa": "2026-09-23T02:15:07.000Z",
-  "rapid": 1154,
-  "blitz": 722,
-  "bullet": 448,
-  "daily": 974,
+  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/540985409.15ef69b1.200x200o.bf97fbe8dcdc.jpg",
+  "profile_url": "https://www.chess.com/member/smj150819",
+  "country_url": "https://api.chess.com/pub/country/KR",
+  "status": "basic",
+  "joined_chess_com": "2026-03-18T12:49:04.000Z",
+  "joined_acfa": "2026-07-28T00:39:09.000Z",
+  "rapid": 899,
+  "blitz": 470,
+  "bullet": 211,
+  "daily": 770,
   "highest_rating": {
     "label": "Rapid",
-    "value": 1154
+    "value": 899
   },
-  "featured_at": "2026-11-24T01:42:54.772Z"
+  "featured_at": "2026-12-01T04:45:27.645Z"
 }
