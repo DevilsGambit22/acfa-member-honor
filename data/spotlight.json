@@ -1,19 +1,19 @@
 {
-  "username": "smj150819",
+  "username": "victorvondoomofficial",
   "title": null,
-  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/540985409.15ef69b1.200x200o.bf97fbe8dcdc.jpg",
-  "profile_url": "https://www.chess.com/member/smj150819",
-  "country_url": "https://api.chess.com/pub/country/KR",
+  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/219312473.d208211b.200x200o.760e215a1a95.jpg",
+  "profile_url": "https://www.chess.com/member/VictorVonDoomOfficial",
+  "country_url": "https://api.chess.com/pub/country/TR",
   "status": "basic",
-  "joined_chess_com": "2026-03-18T12:49:04.000Z",
-  "joined_acfa": "2026-07-28T00:39:09.000Z",
-  "rapid": 899,
-  "blitz": 470,
-  "bullet": 211,
-  "daily": 770,
+  "joined_chess_com": "2023-01-02T13:34:42.000Z",
+  "joined_acfa": "2026-07-18T12:49:54.000Z",
+  "rapid": 427,
+  "blitz": 142,
+  "bullet": 301,
+  "daily": 645,
   "highest_rating": {
-    "label": "Rapid",
-    "value": 899
+    "label": "Chess960",
+    "value": 1200
   },
-  "featured_at": "2026-12-01T04:45:27.645Z"
+  "featured_at": "2026-12-08T03:36:32.884Z"
 }

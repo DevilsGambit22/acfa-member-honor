@@ -240,5 +240,16 @@
       "value": 899
     },
     "featured_at": "2026-12-01T04:45:27.645Z"
+  },
+  {
+    "username": "victorvondoomofficial",
+    "title": null,
+    "avatar": "https://images.chesscomfiles.com/uploads/v1/user/219312473.d208211b.200x200o.760e215a1a95.jpg",
+    "profile_url": "https://www.chess.com/member/VictorVonDoomOfficial",
+    "highest_rating": {
+      "label": "Chess960",
+      "value": 1200
+    },
+    "featured_at": "2026-12-08T03:36:32.884Z"
   }
 ]
