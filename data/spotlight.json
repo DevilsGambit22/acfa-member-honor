@@ -1,19 +1,19 @@
 {
-  "username": "victorvondoomofficial",
+  "username": "stupidpolarbear",
   "title": null,
-  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/219312473.d208211b.200x200o.760e215a1a95.jpg",
-  "profile_url": "https://www.chess.com/member/VictorVonDoomOfficial",
-  "country_url": "https://api.chess.com/pub/country/TR",
-  "status": "basic",
-  "joined_chess_com": "2023-01-02T13:34:42.000Z",
-  "joined_acfa": "2026-07-18T12:49:54.000Z",
-  "rapid": 427,
-  "blitz": 142,
-  "bullet": 301,
-  "daily": 645,
+  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/547889341.824a364d.200x200o.4dabba9d9bee.jpg",
+  "profile_url": "https://www.chess.com/member/StupidPolarBear",
+  "country_url": "https://api.chess.com/pub/country/XT",
+  "status": "premium",
+  "joined_chess_com": "2026-04-10T04:53:25.000Z",
+  "joined_acfa": "2026-08-23T03:57:04.000Z",
+  "rapid": 1761,
+  "blitz": 1316,
+  "bullet": 1176,
+  "daily": 975,
   "highest_rating": {
-    "label": "Chess960",
-    "value": 1200
+    "label": "Rapid",
+    "value": 1761
   },
-  "featured_at": "2026-12-08T03:36:32.884Z"
+  "featured_at": "2026-12-15T11:30:15.954Z"
 }

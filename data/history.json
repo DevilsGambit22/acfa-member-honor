@@ -251,5 +251,16 @@
       "value": 1200
     },
     "featured_at": "2026-12-08T03:36:32.884Z"
+  },
+  {
+    "username": "stupidpolarbear",
+    "title": null,
+    "avatar": "https://images.chesscomfiles.com/uploads/v1/user/547889341.824a364d.200x200o.4dabba9d9bee.jpg",
+    "profile_url": "https://www.chess.com/member/StupidPolarBear",
+    "highest_rating": {
+      "label": "Rapid",
+      "value": 1761
+    },
+    "featured_at": "2026-12-15T11:30:15.954Z"
   }
 ]
