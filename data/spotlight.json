@@ -1,19 +1,19 @@
 {
-  "username": "stupidpolarbear",
+  "username": "ravenorx",
   "title": null,
-  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/547889341.824a364d.200x200o.4dabba9d9bee.jpg",
-  "profile_url": "https://www.chess.com/member/StupidPolarBear",
-  "country_url": "https://api.chess.com/pub/country/XT",
-  "status": "premium",
-  "joined_chess_com": "2026-04-10T04:53:25.000Z",
-  "joined_acfa": "2026-08-23T03:57:04.000Z",
-  "rapid": 1761,
-  "blitz": 1316,
-  "bullet": 1176,
-  "daily": 975,
+  "avatar": "https://images.chesscomfiles.com/uploads/v1/user/575327902.cbdd2f0b.200x200o.3209a407036a.jpg",
+  "profile_url": "https://www.chess.com/member/ravenorx",
+  "country_url": "https://api.chess.com/pub/country/DZ",
+  "status": "basic",
+  "joined_chess_com": "2026-07-08T13:31:42.000Z",
+  "joined_acfa": "2026-07-27T22:05:14.000Z",
+  "rapid": 1301,
+  "blitz": 726,
+  "bullet": 747,
+  "daily": 1014,
   "highest_rating": {
     "label": "Rapid",
-    "value": 1761
+    "value": 1301
   },
-  "featured_at": "2026-12-15T11:30:15.954Z"
+  "featured_at": "2026-12-21T22:07:09.987Z"
 }
