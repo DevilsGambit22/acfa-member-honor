@@ -273,5 +273,16 @@
       "value": 1301
     },
     "featured_at": "2026-12-21T22:07:09.987Z"
+  },
+  {
+    "username": "nomorewar1112",
+    "title": null,
+    "avatar": "https://images.chesscomfiles.com/uploads/v1/user/407011375.b577bfb8.200x200o.103f2f5c4893.png",
+    "profile_url": "https://www.chess.com/member/nomorewar1112",
+    "highest_rating": {
+      "label": "Daily",
+      "value": 806
+    },
+    "featured_at": "2026-12-28T23:50:58.391Z"
   }
 ]
